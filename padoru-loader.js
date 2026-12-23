@@ -20,8 +20,8 @@
   var ds = (document.currentScript && document.currentScript.dataset) || {};
   var num = function (v, def) { v = parseFloat(v); return v > 0 ? v : def; };
   var BASE = (ds.padoruBase || 'https://cdn.jsdelivr.net/gh/umeow0716/webmeji-miku@main/assets/padoru/').replace(/\/?$/, '/');
-  var SPRITE = BASE + 'padoru.gif';
-  var BACKGROUND = BASE + 'padoru-background.png';
+  var SPRITE = BASE + 'padoru.webp';
+  var BACKGROUND = BASE + 'padoru-background.webp';
 
   var settings = {
     count: Math.max(1, Math.round(num(ds.count, 1))),
